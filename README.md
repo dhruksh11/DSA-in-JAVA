@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0344-reverse-string) |
+| [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 ## String
 |  |
 | ------- |
@@ -12,15 +13,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1572-matrix-diagonal-sum) |
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0867-transpose-matrix) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
