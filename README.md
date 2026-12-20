@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
+| [2000-reverse-prefix-of-word](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2000-reverse-prefix-of-word) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0345-reverse-vowels-of-a-string) |
+| [2000-reverse-prefix-of-word](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2000-reverse-prefix-of-word) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Array
 |  |
@@ -39,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
+## Stack
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2000-reverse-prefix-of-word) |
 <!---LeetCode Topics End-->
