@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0136-single-number) |
 | [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0867-transpose-matrix) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0136-single-number) |
 | [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 ## String Matching
 |  |
