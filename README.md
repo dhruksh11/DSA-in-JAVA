@@ -66,5 +66,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0509-fibonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
