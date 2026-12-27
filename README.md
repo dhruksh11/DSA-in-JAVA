@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0387-first-unique-character-in-a-string) |
 | [2000-reverse-prefix-of-word](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2000-reverse-prefix-of-word) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [3894-traffic-signal-color](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1518-water-bottles) |
+| [3894-traffic-signal-color](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1137-n-th-tribonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
 | [1518-water-bottles](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1518-water-bottles) |
+| [3894-traffic-signal-color](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
