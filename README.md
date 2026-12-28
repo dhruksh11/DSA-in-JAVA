@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1572-matrix-diagonal-sum) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
@@ -99,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
