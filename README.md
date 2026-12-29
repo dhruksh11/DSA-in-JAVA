@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0015-3sum) |
 | [0344-reverse-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0015-3sum) |
 | [0136-single-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0136-single-number) |
 | [0832-flipping-an-image](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0867-transpose-matrix) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0015-3sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
 |  |
