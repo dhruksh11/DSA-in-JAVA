@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0387-first-unique-character-in-a-string) |
 | [2000-reverse-prefix-of-word](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3894-traffic-signal-color](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3894-traffic-signal-color) |
 ## Array
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1572-matrix-diagonal-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0001-two-sum) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Queue
 |  |
 | ------- |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
