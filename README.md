@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1137-n-th-tribonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
@@ -111,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/dhruksh11/DSA-in-JAVA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
